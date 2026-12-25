@@ -4,7 +4,7 @@ A floating focus timer for Windows and macOS. Set a session from 1 to 180 minute
 
 ## Downloads
 
-Windows x64 and macOS preview packages are being prepared. Downloads will appear here when available.
+[Windows x64](https://github.com/Sachid-007/stillleaf/releases/download/v2.0.0/Stillleaf-Windows.zip) · [macOS preview](https://github.com/Sachid-007/stillleaf/releases/download/v2.0.0/Stillleaf-Mac.zip) · [Checksums](https://github.com/Sachid-007/stillleaf/releases/download/v2.0.0/SHA256SUMS.txt)
 
 Both apps are unsigned. The Windows build was tested on Windows. The Mac build has not been tested on macOS.
 
@@ -18,4 +18,4 @@ Click the three dots or press **Escape** in the desktop app to change the scene,
 
 Choose a grazing Triceratops, a crested dinosaur, a reader beneath an apple tree or a yeti in the snow. Turn off **Animate** for a still scene.
 
-[Report a problem](https://github.com/Sachid-007/stillleaf/issues)
+[Release notes](https://github.com/Sachid-007/stillleaf/releases/tag/v2.0.0) · [Report a problem](https://github.com/Sachid-007/stillleaf/issues)
