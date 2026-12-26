@@ -19,3 +19,8 @@ Click the three dots or press **Escape** in the desktop app to change the scene,
 Choose a grazing Triceratops, a crested dinosaur, a reader beneath an apple tree or a yeti in the snow. Turn off **Animate** for a still scene.
 
 [Release notes](https://github.com/Sachid-007/stillleaf/releases/tag/v2.0.0) · [Report a problem](https://github.com/Sachid-007/stillleaf/issues)
+
+## Contributors
+
+- [Sachid Swain](https://github.com/Sachid-007) — Creator of Stillleaf. Developed the concept and directed the design, character animation and testing.
+- **ChatGPT (OpenAI)** — AI assistant for coding, animation refinements, debugging and release preparation.
