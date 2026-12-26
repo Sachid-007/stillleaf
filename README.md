@@ -23,4 +23,4 @@ Choose a grazing Triceratops, a crested dinosaur, a reader beneath an apple tree
 ## Contributors
 
 - [Sachid Swain](https://github.com/Sachid-007) — Creator of Stillleaf. Developed the concept and directed the design, character animation and testing.
-- **ChatGPT (OpenAI)** — AI assistant for coding, animation refinements, debugging and release preparation.
+- **[GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) (OpenAI)** — AI assistant for coding, animation refinements, debugging and release preparation.
